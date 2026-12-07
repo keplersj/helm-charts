@@ -9,7 +9,7 @@ replicaCount: 1
 image:
   repository: ghcr.io/gramps-project/grampsweb
   # Defaults to the chart appVersion.
-  tag: ""
+  tag: "@sha256:bf672745c0428ec37f398f51a89e07a0dabe4f2abc1038fd0952e358ae0228a3"
   # Pin for reproducibility, e.g. sha256:...
   digest: ""
   pullPolicy: IfNotPresent
